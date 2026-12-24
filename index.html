@@ -1,656 +1,293 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <title>My Portfolio</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Free Website Template" name="keywords">
-    <meta content="Free Website Template" name="description">
-
-    <!-- Favicon -->
-    <link href="img/favicon.ico" rel="icon">
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- CSS Libraries -->
-    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afia Anam Mim</title>
+<meta name="description" content="Afia Anam Mim, Computer Science student at University of Asia Pacific, interested in AI and machine learning.">
+<style>
+:root{--bg:#10162a;--card:#182039;--ink:#eef1fa;--mute:#aab4cf;--accent:#9aa8ff;--line:#2c3657;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:radial-gradient(circle at 80% 0,#26336b 0,transparent 480px) var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:960px;margin:auto;padding-left:20px;padding-right:20px}
+a{color:var(--accent)}
+[hidden]{display:none!important}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:14px;padding-bottom:14px;white-space:nowrap}
+nav a{text-decoration:none;color:var(--mute)}
+nav b{margin-right:auto}
+header{display:flex;flex-wrap:wrap-reverse;gap:32px;align-items:center;align-content:center;min-height:calc(100vh - 55px);padding-top:48px;padding-bottom:48px}
+header>div{flex:1 1 320px}
+header>img{width:250px;height:300px;object-fit:cover;border-radius:125px 125px 12px 12px;margin:auto}
+h1{overflow-wrap:anywhere;font:700 clamp(1.9rem,6vw,3rem)/1.1 Georgia,serif;margin-bottom:12px}
+h2{font:700 1.7rem Georgia,serif;margin-bottom:24px}
+h3{font-size:1.05rem}
+p,.mute{color:var(--mute)}
+#typed{color:var(--accent);min-height:1.7em}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{padding:9px 18px;border:1px solid var(--accent);border-radius:6px;text-decoration:none;color:var(--accent);background:none;font:inherit;cursor:pointer}
+.btn.main,.btn.on{background:var(--accent);color:var(--bg)}
+.stats{display:flex;gap:12px;text-align:center;margin-top:48px}
+.stats div{flex:1;border-block:1px solid var(--line);padding:16px 4px}
+.stats b{display:block;font:700 2rem Georgia,serif;color:var(--accent)}
+.stats span{font-size:.85rem;color:var(--mute)}
+section{padding-top:72px;padding-bottom:32px;border-top:1px solid var(--line)}
+#about{padding-top:110px}
+.about{display:grid;gap:40px;grid-template-columns:320px 1fr;align-items:start}
+.about-photo{display:block;width:100%;height:auto;border-radius:12px}
+.skills-title{margin-top:36px}
+.skills{display:grid;gap:14px 28px;grid-template-columns:repeat(2,1fr)}
+.skill p{display:flex;justify-content:space-between}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+#awards .grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));align-items:start}
+#awards .card img{height:auto;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){
+#viewer[open]{animation:zoom .3s ease}
+@keyframes zoom{from{opacity:0;transform:scale(.6)}}
+}
+.kicker{color:var(--accent)}
+@media(max-width:700px){.about{grid-template-columns:1fr}.about-photo{max-width:420px}}
+@media(max-width:520px){.skills{grid-template-columns:1fr}}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));clear:both;padding-top:20px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:20px;color:var(--ink);text-decoration:none;text-align:left;font:inherit}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:6px;margin-bottom:10px}
+a.card:hover,a.card:focus-visible,button.card:hover{border-color:var(--accent)}
+button.card{cursor:pointer}
+.more{display:inline-block;margin-top:12px;color:var(--accent)}
+.line{position:relative}
+.line::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line)}
+.item{position:relative;width:calc(50% - 28px);margin-bottom:24px}
+.item:nth-child(even){margin-left:auto}
+.item::after{content:"";position:absolute;top:24px;right:-35px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.item:nth-child(even)::after{right:auto;left:-35px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] .more-text{margin-top:10px}
+dialog{margin:auto;max-width:min(900px,94vw);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:14px;text-align:right}
+dialog::backdrop{background:#000c}
+dialog img{display:block;max-width:100%;max-height:75vh;margin:0 auto 12px}
+footer{margin-top:96px;background:var(--card);border-top:1px solid var(--line);padding:72px 0 40px}
+.contact{display:grid;gap:48px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.list a{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+.list span{color:var(--mute)}
+.list a[href]:hover{color:var(--accent)}
+h3.sub{margin:32px 0 4px}
+.copy{margin-top:56px;text-align:center;font-size:.85rem}
+@media(max-width:640px){
+.line::before{left:5px}
+.item,.item:nth-child(even){width:auto;margin-left:30px}
+.item::after,.item:nth-child(even)::after{left:-30px;right:auto}
+}
+@media(prefers-reduced-motion:no-preference){
+header>img{animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.rv{transition:opacity .7s,translate .7s,scale .25s}
+.rv.hide{opacity:0;translate:0 40px}
+.item.hide{translate:-60px 0}
+.item:nth-child(even).hide{translate:60px 0}
+.card:hover{translate:0 -6px}
+.bar i{transition:width 1.6s ease .2s}
+.skills.hide .bar i{width:0!important}
+}
+#msg{display:flex;flex-direction:column;gap:12px;align-self:start;background:var(--bg)}
+#msg input,#msg textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:11px;width:100%}
+#msg textarea{resize:vertical}
+#viewer img{margin:12px auto 0}
+#awards a.card,#honours a.card{cursor:zoom-in}
+.grid.hobbies,.grid.honours{grid-template-columns:repeat(2,1fr);gap:24px}
+.hobbies .card,.honours .card{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;padding:0;border:0;border-radius:0;overflow:hidden;background:none}
+.hobbies .card:hover,.honours .card:hover{translate:none}
+.hobbies .card img,.honours .card img{width:100%;height:auto;aspect-ratio:4/5;align-self:center;margin:0;border-radius:0;object-fit:cover}
+.honours .card img{object-fit:contain;background:var(--card)}
+.hobbies .card div,.honours .card div{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;padding:18px}
+.hobbies .card div::before,.honours .card div::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--accent);scale:0 1;transform-origin:left}
+.hobbies h3,.honours h3{color:var(--accent);margin-bottom:6px}
+.hobbies p,.honours p{font-size:.9rem;line-height:1.55}
+.card:is(:hover,:focus,:active) div::before{scale:1 1}
+.card:is(:hover,:focus,:active) div :is(h3,p){color:var(--bg)}
+@media(prefers-reduced-motion:no-preference){
+.hobbies .card div::before,.honours .card div::before{transition:scale .45s ease}
+.hobbies h3,.hobbies p,.honours h3,.honours p{transition:color .3s,translate .45s}
+.card:is(:hover,:focus,:active) div :is(h3,p){translate:6px 0}
+}
+@media(max-width:760px){.grid.hobbies,.grid.honours{grid-template-columns:1fr}}
+</style>
 </head>
+<body>
+<nav><div class="wrap"><b>Afia Anam Mim</b><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#honours">Awards</a><a href="#awards">Certificates</a><a href="#interests">Hobbies</a><a href="#contact">Contact</a></div></nav>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <!-- Nav Bar Start -->
-    <div class="navbar navbar-expand-lg bg-light navbar-light">
-        <div class="container-fluid">
-            <a href="index.html" class="navbar-brand">My Portfolio</a>
-            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+<header class="wrap" id="home">
+<div>
+<h1>Assalamualaikum, I’m Afia Anam.</h1>
+<h3 id="typed">Student at UAP</h3>
+<p>I enjoy solving problems, and my academic interests are in Artificial Intelligence and Machine Learning.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/afiamim">GitHub</a><a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/afiaanammim/">LinkedIn</a></div>
+<div class="stats">
+<div><b data-count="4">4</b><span>VC Awards</span></div>
+<div><b data-count="4">4</b><span>Academic projects</span></div>
+<div><b data-count="4">4</b><span>Programming languages</span></div>
+</div>
+</div>
+<img src="img/frontImg.jpg" alt="Portrait of Afia Anam Mim">
+</header>
 
-            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
-                <div class="navbar-nav ml-auto">
-                    <a href="#home" class="nav-item nav-link active">Home</a>
-                    <a href="#about" class="nav-item nav-link">About</a>
-                    <a href="#education" class="nav-item nav-link">Education</a>
-                    <a href="#projects" class="nav-item nav-link">Projects</a>
-                    <a href="#awards" class="nav-item nav-link">Awards</a>
-                    <a href="#hobbies" class="nav-item nav-link">Hobbies</a>
-                    <a href="#contact" class="nav-item nav-link">Contact</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Nav Bar End -->
+<main class="wrap">
+<section id="about">
+<div class="about">
+<img class="about-photo rv" src="img/img2.jpg" alt="Afia Anam Mim">
+<div>
+<h2>About me</h2>
+<p>I am Afia, a fourth-year Computer Science and Engineering student passionate about problem solving. Over the past three years, I have developed solid skills in Data Structures and Algorithms, Competitive Programming, and core mathematical concepts including Probability and Statistics &amp; learn Machine Learning. I am proficient in C programming language, Java, Python and SQL. My academic interests lie in Artificial Intelligence, Machine Learning.</p>
+<h2 class="skills-title">Skills</h2>
+<div class="skills rv">
+<div class="skill"><p><span>HTML</span><span>85%</span></p><div class="bar"><i style="width:85%"></i></div></div>
+<div class="skill"><p><span>CSS</span><span>60%</span></p><div class="bar"><i style="width:60%"></i></div></div>
+<div class="skill"><p><span>Python</span><span>80%</span></p><div class="bar"><i style="width:80%"></i></div></div>
+<div class="skill"><p><span>Java</span><span>85%</span></p><div class="bar"><i style="width:85%"></i></div></div>
+<div class="skill"><p><span>C++</span><span>65%</span></p><div class="bar"><i style="width:65%"></i></div></div>
+<div class="skill"><p><span>MySQL</span><span>95%</span></p><div class="bar"><i style="width:95%"></i></div></div>
+<div class="skill"><p><span>Software Development (Spring Boot &amp; Django)</span><span>70%</span></p><div class="bar"><i style="width:70%"></i></div></div>
+<div class="skill"><p><span>Machine Learning &amp; Research</span><span>45%</span></p><div class="bar"><i style="width:45%"></i></div></div>
+</div>
+</div>
+</div>
+<div class="grid">
+<div class="card rv"><h3>Programming</h3><p>C, C++, Java, Python</p></div>
+<div class="card rv"><h3>Web and databases</h3><p>HTML, CSS, SQL, MySQL</p></div>
+<div class="card rv"><h3>Foundations</h3><p>Data structures, algorithms, probability and statistics</p></div>
+</div>
+</section>
 
+<section id="education">
+<h2>Education</h2>
+<div class="line">
+<details class="item card rv"><summary><p>2023–2027</p><h3>B.Sc. in Computer Science and Engineering</h3><span class="more">Show details</span></summary><p class="more-text">University of Asia Pacific. Academic interests: Artificial Intelligence and Machine Learning.</p></details>
+<details class="item card rv"><summary><p>2019–2021</p><h3>Higher Secondary School Certificate</h3><span class="more">Show details</span></summary><p class="more-text">Science, Shaheed Police Smrity School &amp; College.</p></details>
+<details class="item card rv"><summary><p>2017–2019</p><h3>Secondary School Certificate</h3><span class="more">Show details</span></summary><p class="more-text">Science, Monipur High School, Branch-3.</p></details>
+</div>
+</section>
 
-    <!-- Hero Start -->
-    <div class="hero" id="home">
-        <div class="container-fluid">
-            <div class="row align-items-center">
-                <div class="col-sm-12 col-md-6">
-                    <div class="hero-content">
-                        <div class="hero-text">
-                            <p>I'm</p>
-                            <h1>Afia Anam Mim</h1>
-                            <h2></h2>
-                            <div class="typed-text">Student at UAP, Learner, Research Enthusiast-AI & ML</div>
-                        </div>
-                        <div class="hero-btn">
-                            <a class="btn" href="#contact">Contact Me</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-12 col-md-6 d-none d-md-block">
-                    <div class="hero-image">
-                        <img src="img/frontImg.jpg" alt="Hero Image">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Hero End -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<a class="card rv" href="https://github.com/afiamim/Hospital-management-system" target="_blank" rel="noopener"><h3>Hospital Management System</h3><p><small>Mar 2025 - Apr 2025</small></p><p><b>Tools: Java, OOP</b></p><p>A Java application built with object-oriented programming to organise hospital records and day-to-day management tasks.</p><span class="more">View on GitHub</span></a>
+<a class="card rv" href="https://github.com/afiamim/BloodProject" target="_blank" rel="noopener"><h3>Blood Bank Management System</h3><p><small>Sep 2025 - Nov 2025</small></p><p><b>Tools: Oracle SQL</b></p><p>A database project to manage blood bank information in a structured way.</p><span class="more">View on GitHub</span></a>
+<a class="card rv" href="https://github.com/afiamim/ShilpoShop" target="_blank" rel="noopener"><h3>ShilpoShop - A Local Artisan Website</h3><p><small>Mar 2026 - Apr 2026</small></p><p><b>Tools: Python, CSS, Django, HTML</b></p><p>A website that showcases the work of local artisans and helps visitors discover their handmade products.</p><span class="more">View on GitHub</span></a>
+<a class="card rv" href="https://github.com/masudrana-prog/EcoSphere" target="_blank" rel="noopener"><h3>EcoSphere - A Smart Tree Plantation, Monitoring &amp; Sustainability Platform</h3><p><small>Aug 2026 - Nov 2026</small></p><p><b>Tools: Spring Boot, Java</b></p><p>A platform that supports tree plantation, keeps track of planted trees and encourages a more sustainable environment.</p><span class="more">View on GitHub</span></a>
+</div>
+</section>
 
+<section id="honours">
+<h2>Awards</h2>
+<div class="grid honours">
+<a class="card rv" href="img/award1.jpeg"><img src="img/award1.jpeg" alt="Vice Chancellor’s List"><div><h3>Vice Chancellor’s List</h3><p>Recognised for outstanding academic performance in Spring 2025, with a GPA in the 3.90 to 4.00 range.</p></div></a>
+<a class="card rv" href="img/award2.jpg"><img src="img/award2.jpg" alt="Celebrating with fellow awardees"><div><h3>Celebrating with fellow awardees</h3><p>A proud moment with other students at the award ceremony, each holding our certificates.</p></div></a>
+<a class="card rv" href="img/award3.jpg"><img src="img/award3.jpg" alt="On stage"><div><h3>On stage</h3><p>Receiving recognition at a university ceremony from our Vice Chancellor sir.</p></div></a>
+<a class="card rv" href="img/award4.jpg"><img src="img/award4.jpg" alt="Career Workshop &amp; Job Fair 2026"><div><h3>Career Workshop &amp; Job Fair 2026</h3><p>With participants of the UAP CSE Career Workshop and Job Fair, a day of learning and career guidance.</p></div></a>
+</div>
+</section>
 
-    <!-- About Start -->
-    <div class="about wow fadeInUp" data-wow-delay="0.1s" id="about">
-        <div class="container-fluid">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <div class="about-img">
-                        <img src="img/img2.jpg" alt="Image">
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="about-content">
-                        <div class="section-header text-left">
-                            <p>Learn About Me</p>
-                            <h2>My Skills</h2>
-                        </div>
-                        <div class="about-text">
-                            <p>
-                                I am Afia, a third-year Computer Science and Engineering student passionate about
-                                problem solving.
-                                Over the past two years, I have developed solid skills in Data Structures and
-                                Algorithms, Competitive Programming, and core mathematical concepts including
-                                Probability and Statistics.
+<section id="awards">
+<h2>Certificates</h2>
+<div class="btns" id="filters"><button class="btn on" data-f="all">All</button><button class="btn" data-f="training">SkillForge 2026</button><button class="btn" data-f="s25">Spring 2025</button><button class="btn" data-f="s24">Spring 2024</button><button class="btn" data-f="f24">Fall 2024</button><button class="btn" data-f="f23">Fall 2023</button></div>
+<div class="grid">
+<a class="card rv" data-term="training" href="img/SkillForge.jpeg"><img src="img/SkillForge.jpeg" alt="SkillForge 2026 certificate of participation"><h3>UAP CSE SkillForge 2026</h3><p>Training program, 8 July 2026</p></a>
+<a class="card rv" data-term="s25" href="img/Spring25.jpeg"><img src="img/Spring25.jpeg" alt="VC Award certificate, Spring 2025"><h3>VC Award, 4th semester</h3><p>Spring 2025</p></a>
+<a class="card rv" data-term="s24" href="img/Spring24.jpg"><img src="img/Spring24.jpg" alt="VC Award certificate, Spring 2024"><h3>VC Award, 3rd semester</h3><p>Spring 2024</p></a>
+<a class="card rv" data-term="f24" href="img/Fall24.jpg"><img src="img/Fall24.jpg" alt="VC Award certificate, Fall 2024"><h3>VC Award, 2nd semester</h3><p>Fall 2024</p></a>
+<a class="card rv" data-term="f23" href="img/Fall23.jpg"><img src="img/Fall23.jpg" alt="VC Award certificate, Fall 2023"><h3>VC Award, 1st semester</h3><p>Fall 2023</p></a>
+</div>
+</section>
 
-                                I am proficient in C, C++, Java, and SQL.
-                                My academic interests lie in Artificial Intelligence, Machine Learning.
-                            </p>
-                        </div>
-                        <div class="skills">
-                            <div class="skill-name">
-                                <p>HTML</p>
-                                <p>85%</p>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0"
-                                    aria-valuemax="100"></div>
-                            </div>
-                            <div class="skill-name">
-                                <p>CSS</p>
-                                <p>60%</p>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0"
-                                    aria-valuemax="100"></div>
-                            </div>
-                            <div class="skill-name">
-                                <p>Python</p>
-                                <p>80%</p>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0"
-                                    aria-valuemax="100"></div>
-                            </div>
-                            <div class="skill-name">
-                                <p>Java</p>
-                                <p>85%</p>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0"
-                                    aria-valuemax="100"></div>
-                            </div>
-                            <div class="skill-name">
-                                <p>C++</p>
-                                <p>65%</p>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0"
-                                    aria-valuemax="100"></div>
-                            </div>
-                            <div class="skill-name">
-                                <p>MySQL</p>
-                                <p>95%</p>
-                            </div>
-                            <div class="progress">
-                                <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0"
-                                    aria-valuemax="100"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- About End -->
-
-    <!-- Education Start -->
-    <div class="experience" id="education">
-        <div class="container">
-            <header class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                <p>My Resume</p>
-                <h2>Education</h2>
-            </header>
-            <div class="timeline">
-                <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
-                    <div class="timeline-text">
-                        <div class="timeline-date">2023 - 2027</div>
-                        <h2>B.Sc in Computer Science</h2>
-                        <h4>University of Asia Pacific</h4>
-                        <p>
-                            Developing strong foundations in algorithms, problem solving, and software development with
-                            a growing interest in AI & ML.
-                        </p>
-                    </div>
-                </div>
-                <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
-                    <div class="timeline-text">
-                        <div class="timeline-date">2019 - 2021</div>
-                        <h2>Higher Secondary School Certificate</h2>
-                        <h4>Shaheed Police Smrity School & College</h4>
-                        <p>
-                            Completed higher secondary education with a focus on Science, building a strong foundation
-                            in Mathematics and Physics.
-                        </p>
-                    </div>
-                </div>
-                <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
-                    <div class="timeline-text">
-                        <div class="timeline-date">2017 - 2019</div>
-                        <h2>Secondary School Certificate</h2>
-                        <h4>Monipur High School, Branch-3</h4>
-                        <p>
-                            Science background with strong academic foundation.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-    <!-- Education End -->
-
-    <!-- Project Start -->
-    <div class="service" id="projects">
-        <div class="container">
-            <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                <p>What I do</p>
-                <h2>Projects</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.0s">
-                    <div class="service-item">
-                        <div class="service-icon">
-                            <i class="fa fa-laptop"></i>
-                        </div>
-                        <div class="service-text">
-                            <h3>Java Project</h3>
-                            <p>
-                                Building a Java project about Hospital Management System using OOP.
-                            </p>
-                            <p>
-                                Year - 2025(3rd Semester)
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="service-item">
-                        <div class="service-icon">
-                            <i class="fa fa-laptop-code"></i>
-                        </div>
-                        <div class="service-text">
-                            <h3>Backend Project</h3>
-                            <p>
-                                A DBMS project named Blood Bank Management System using HTML, Oracle SQL.
-                            </p>
-                            <p> Year - 2025(4th Semester) </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>-->
-
-    <!-- Banner Start -->
-    <!--<div class="banner wow zoomIn" data-wow-delay="0.1s">
-        <div class="container">
-            <div class="section-header text-center">
-                <p>Reasonable Price</p>
-                <h2>Get A <span>Special</span> Price</h2>
-            </div>
-            <div class="container banner-text">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nec pretium mi. Curabitur
-                    facilisis ornare velit non vulputate. Aliquam metus tortor, auctor id gravida condimentum, viverra
-                    quis sem. Curabitur non nisl nec nisi scelerisque maximus.
-                </p>
-                <a href="#" class="btn">Pricing Plan</a>
-            </div>
-        </div>
-    </div> -->
-    <!-- Banner End -->
+<section id="interests">
+<p class="kicker">What I Enjoy</p>
+<h2>My Hobbies</h2>
+<div class="grid hobbies">
+<div class="card rv" tabindex="0"><img src="img/Reading.jpg" alt="Book reading"><div><h3>Book Reading</h3><p>I enjoy exploring diverse books and expressing my thoughts through journaling.</p></div></div>
+<div class="card rv" tabindex="0"><img src="img/patenga.jpg" alt="Traveling"><div><h3>Traveling</h3><p>I enjoy traveling and exploring new places.</p></div></div>
+<div class="card rv" tabindex="0"><img src="img/photography.jpg" alt="Photography"><div><h3>Photography</h3><p>I love photography and capturing meaningful moments.</p></div></div>
+<div class="card rv" tabindex="0"><img src="img/cooking.jpg" alt="Cooking"><div><h3>Cooking</h3><p>I enjoy cooking and experimenting with new recipes.</p></div></div>
+</div>
+</section>
+</main>
 
 
-    <!-- Awards Start -->
-    <div class="portfolio" id="awards">
-        <div class="container">
-            <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                <p>My Portfolio</p>
-                <h2>Awards & Certificate</h2>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <ul id="portfolio-filter">
-                        <li data-filter="*" class="filter-active">All</li>
-                        <li data-filter=".filter-1">Spring 2024</li>
-                        <li data-filter=".filter-2">Fall 2024</li>
-                        <li data-filter=".filter-3">Fall 2023</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row portfolio-container">
-                <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.0s">
-                    <div class="portfolio-wrap">
-                        <div class="portfolio-img">
-                            <img src="img/Spring24.jpg" alt="Image">
-                        </div>
-                        <div class="portfolio-text">
-                            <h3>VC Award(3rd Semester)</h3>
-                            <a class="btn" href="img/Spring24.jpg" data-lightbox="portfolio">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="portfolio-wrap">
-                        <div class="portfolio-img">
-                            <img src="img/Fall24.jpg" alt="Image">
-                        </div>
-                        <div class="portfolio-text">
-                            <h3>VC Award(2nd semester)</h3>
-                            <a class="btn" href="img/Fall24.jpg" data-lightbox="portfolio">+</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="0.4s">
-                    <div class="portfolio-wrap">
-                        <div class="portfolio-img">
-                            <img src="img/Fall23.jpg" alt="Image">
-                        </div>
-                        <div class="portfolio-text">
-                            <h3>VC Award(1st semester)</h3>
-                            <a class="btn" href="img/Fall23.jpg" data-lightbox="portfolio">+</a>
-                        </div>
-                    </div>
-                </div>
+<dialog id="viewer" aria-label="Enlarged picture"><form method="dialog"><button class="btn">Close ✕</button></form><img alt=""></dialog>
 
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio End -->
-
-
-    <!-- Banner Start -->
-    <!-- <div class="banner wow zoomIn" data-wow-delay="0.1s">
-        <div class="container">
-            <div class="section-header text-center">
-                <p>Awesome Discount</p>
-                <h2>Get <span>30%</span> Discount</h2>
-            </div>
-            <div class="container banner-text">
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nec pretium mi. Curabitur
-                    facilisis ornare velit non vulputate. Aliquam metus tortor, auctor id gravida condimentum, viverra
-                    quis sem. Curabitur non nisl nec nisi scelerisque maximus.
-                </p>
-                <a class="btn">Order Now</a>
-            </div>
-        </div>
-    </div> -->
-    <!-- Banner End -->
-
-
-    <!-- Testimonial Start -->
-    <!--<div class="testimonial wow fadeInUp" data-wow-delay="0.1s" id="review">
-        <div class="container">
-            <div class="testimonial-icon">
-                <i class="fa fa-quote-left"></i>
-            </div>
-            <div class="owl-carousel testimonials-carousel">
-                <div class="testimonial-item">
-                    <div class="testimonial-img">
-                        <img src="img/testimonial-1.jpg" alt="Image">
-                    </div>
-                    <div class="testimonial-text">
-                        <p>
-                            Lorem ipsum dolor sit amet consec adipis elit. Etiam accums lacus eget velit tincid, quis
-                            suscip justo dictum. Lorem ipsum dolor sit amet consec adipis elit.
-                        </p>
-                        <h3>Customer Name</h3>
-                        <h4>Profession</h4>
-                    </div>
-                </div>
-                <div class="testimonial-item">
-                    <div class="testimonial-img">
-                        <img src="img/testimonial-2.jpg" alt="Image">
-                    </div>
-                    <div class="testimonial-text">
-                        <p>
-                            Lorem ipsum dolor sit amet consec adipis elit. Etiam accums lacus eget velit tincid, quis
-                            suscip justo dictum. Lorem ipsum dolor sit amet consec adipis elit.
-                        </p>
-                        <h3>Customer Name</h3>
-                        <h4>Profession</h4>
-                    </div>
-                </div>
-                <div class="testimonial-item">
-                    <div class="testimonial-img">
-                        <img src="img/testimonial-3.jpg" alt="Image">
-                    </div>
-                    <div class="testimonial-text">
-                        <p>
-                            Lorem ipsum dolor sit amet consec adipis elit. Etiam accums lacus eget velit tincid, quis
-                            suscip justo dictum. Lorem ipsum dolor sit amet consec adipis elit.
-                        </p>
-                        <h3>Customer Name</h3>
-                        <h4>Profession</h4>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div> -->
-    <!-- Testimonial End -->
-
-
-    <!-- Team Start -->
-    <div class="team" id="hobbies">
-        <div class="container">
-            <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                <p>What I Enjoy</p>
-                <h2>My Hobbies</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.0s">
-                    <div class="team-item">
-                        <div class="team-img">
-                            <img src="img/Reading.jpg" alt="Image">
-                        </div>
-                        <div class="team-text">
-                            <h2>Book Reading</h2>
-                            <p>
-                                I enjoy exploring diverse books and expressing my thoughts through journaling.
-                            </p>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
-                    <div class="team-item">
-                        <div class="team-img">
-                            <img src="img/patenga.jpg" alt="Image">
-                        </div>
-                        <div class="team-text">
-                            <h2>Traveling</h2>
-                            <p>
-                                I enjoy traveling and exploring new places.
-                            </p>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.4s">
-                    <div class="team-item">
-                        <div class="team-img">
-                            <img src="img/photography.jpg" alt="Image">
-                        </div>
-                        <div class="team-text">
-                            <h2>Photography</h2>
-                            <p>
-
-                                I love photography and capturing meaningful moments.
-                            </p>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.6s">
-                    <div class="team-item">
-                        <div class="team-img">
-                            <img src="img/cooking.jpg" alt="Image">
-                        </div>
-                        <div class="team-text">
-                            <h2>Cooking</h2>
-                            <p>
-                                I enjoy cooking and experimenting with new recipes.
-                            </p>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Team End -->
-
-
-    <!-- Contact Start -->
-    <div class="contact wow fadeInUp" data-wow-delay="0.1s" id="contact">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-5">
-                    <!-- <div class="contact-img">
-                        <img src="img/contact.jpg" alt="Image">
-                    </div> -->
-                </div>
-                <div class="col-md-8">
-                    <div class="contact-form">
-                        <h4 class="text-white mb-4">Receive messages instantly with contact </h4>
-                        <form>
-                            <div class="control-group mb-3">
-                                <input type="text" class="form-control" placeholder="Your Name" />
-                            </div>
-                            <div class="control-group mb-3">
-                                <input type="email" class="form-control" placeholder="Your Email" />
-                            </div>
-                            <div class="control-group mb-3">
-                                <input type="text" class="form-control" placeholder="Subject" />
-                            </div>
-                            <div class="control-group">
-                                <textarea class="form-control" placeholder="Message"></textarea>
-                            </div>
-                            <div>
-                                <button class="btn">Send Message</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Contact End -->
-    <!-- Contact Start -->
-    <div class="contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2>Contact Me</h2>
-
-            </div>
-
-            <div class="row">
-                <div class="col-md-6">
-                    <div class="contact-info">
-                        <p><i class="fa fa-user"></i>Afia Anam</p>
-                        <p><i class="fa fa-tag"></i>Student at UAP </p>
-                        <p><i class="fa fa-map-marker"></i>84, West Shewrapara, Road no.3, Mirpur, Dhaka-1216.</p>
-                        <p><i class="fa fa-envelope"></i><a href="afiaanammim248@gmail.com">afiaanammim248@gmail.com</a>
-                        </p>
-                        <p><i class="fa fa-phone"></i><a href="tel:+880-1755852883">+880-1755852883</a></p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <!-- Blog Start -->
-    <!--      
-    <div class="blog" id="blog">
-        <div class="container">
-            <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                <p>From Blog</p>
-                <h2>Latest Articles</h2>
-            </div>
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="blog-item wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="blog-img">
-                            <img src="img/blog-1.jpg" alt="Blog">
-                        </div>
-                        <div class="blog-text">
-                            <h2>Lorem ipsum dolor sit amet</h2>
-                            <div class="blog-meta">
-                                <p><i class="far fa-user"></i>Admin</p>
-                                <p><i class="far fa-list-alt"></i>Web Design</p>
-                                <p><i class="far fa-calendar-alt"></i>01-Jan-2045</p>
-                                <p><i class="far fa-comments"></i>5</p>
-                            </div>
-                            <p>
-                                Lorem ipsum dolor sit amet elit. Nullam commodo mattis mi. Nullam eu erat lectus. Proin
-                                viverra risus vitae luctus. Proin ut ante, vitae sapien. Fusce sem ac erat rhoncus,
-                                ornare mattis nisl massa et eros vitae pulvin
-                            </p>
-                            <a class="btn" href="">Read More <i class="fa fa-angle-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="blog-item wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="blog-img">
-                            <img src="img/blog-2.jpg" alt="Blog">
-                        </div>
-                        <div class="blog-text">
-                            <h2>Lorem ipsum dolor sit amet</h2>
-                            <div class="blog-meta">
-                                <p><i class="far fa-user"></i>Admin</p>
-                                <p><i class="far fa-list-alt"></i>Apps Design</p>
-                                <p><i class="far fa-calendar-alt"></i>01-Jan-2045</p>
-                                <p><i class="far fa-comments"></i>10</p>
-                            </div>
-                            <p>
-                                Lorem ipsum dolor sit amet elit. Nullam commodo mattis mi. Nullam eu erat lectus. Proin
-                                viverra risus vitae luctus. Proin ut ante, vitae sapien. Fusce sem ac erat rhoncus,
-                                ornare mattis nisl massa et eros vitae pulvin
-                            </p>
-                            <a class="btn" href="">Read More <i class="fa fa-angle-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>  -->
-    <!-- Blog End -->
-
-
-    <!-- Footer Start -->
-    <div class="footer wow fadeIn" data-wow-delay="0.3s">
-        <div class="container-fluid">
-            <div class="container">
-                <div class="footer-info">
-                    <h2>Afia Anam Mim</h2>
-                    <!--  <h3>84, West Shewrapara, Road no.3, Mirpur, Dhaka-1216.</h3> -->
-                    <div class="footer-menu">
-                        <p>+8801755852883</p>
-                        <p>afiaanammim248@gmail.com</p>
-                    </div>
-                    <div class="footer-social">
-                        <a href="afiaanammim248@gmail.com"><i class="fa fa-envelop"></i></a>
-                        <a href="https://www.facebook.com/afia.anam.54"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://github.com/afiamim" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/afiaanammim/" target="_blank"><i
-                                class="fab fa-linkedin-in"></i></a>
-                    </div>
-                    <div class="footer-social">
-                        <a href="https://aunticayon01.github.io/myPortfolio2/" target="_blank">Auntic Ayon</a> |
-                        <a href="https://arafatdotcse.github.io/arafat-personal-portfolio/" target="_blank">Arafat</a>
-                    </div>
-                </div>
-            </div>
-            <div class="container copyright">
-                <p>&copy; <a href="#">Your Site Name</a>, All Right Reserved |
-
-                    <!--/*** The author’s attribution link must remain intact in the template. ***/-->
-                    <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
-                    Designed By <a href="https://htmlcodex.com">HTML Codex</a>
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- Footer End -->
-
-
-    <!-- Back to top button -->
-    <a href="#" class="btn back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-
-    <!-- Pre Loader -->
-    <div id="loader" class="show">
-        <div class="loader"></div>
-    </div>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+<footer id="contact">
+<div class="wrap">
+<div class="contact">
+<div>
+<h2>Get in touch</h2>
+<p>I’m happy to talk about AI and ML research, projects and learning opportunities.</p>
+<p style="margin-top:24px">Afia Anam<br>Student at UAP<br>84, West Shewrapara, Road no.3, Mirpur, Dhaka-1216.</p>
+<div class="list">
+<a href="mailto:afiaanammim248@gmail.com">Email<span>afiaanammim248@gmail.com</span></a>
+<a href="tel:+8801755852883">Phone<span>+880-1755852883</span></a>
+<a target="_blank" rel="noopener" href="https://github.com/afiamim">GitHub<span>afiamim</span></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/afiaanammim/">LinkedIn<span>afiaanammim</span></a>
+<a target="_blank" rel="noopener" href="https://www.facebook.com/afia.anam.54">Facebook<span>afia.anam.54</span></a>
+</div>
+</div>
+<form class="card" id="msg" action="https://formsubmit.co/afiaanammim248@gmail.com" method="POST" target="_blank">
+<h3>Send a message</h3>
+<input name="name" placeholder="Your name" aria-label="Your name" required>
+<input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+<input name="_subject" placeholder="Subject" aria-label="Subject" required>
+<textarea name="message" rows="5" placeholder="Message" aria-label="Message" required></textarea>
+<input type="text" name="_honey" hidden>
+<button class="btn main" type="submit">Send message</button>
+</form>
+</div>
+<h3 class="sub">Other portfolios</h3>
+<div class="list">
+<a href="https://aunticayon01.github.io/myPortfolio2/" target="_blank" rel="noopener">Auntic Ayon<span>Visit portfolio</span></a>
+<a href="https://arafatdotcse.github.io/arafat-personal-portfolio/" target="_blank" rel="noopener">Arafat<span>Visit portfolio</span></a>
+</div>
+<p class="copy">© 2026 Afia Anam Mim</p>
+</div>
+</footer>
+<script>
+const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const words=["Student at UAP","Learner","Research Enthusiast in AI & ML"];
+const el=document.getElementById("typed");
+let w=0,n=0,del=false;
+function type(){
+  const t=words[w];
+  n+=del?-1:1;
+  el.textContent=t.slice(0,n);
+  let wait=del?40:90;
+  if(!del&&n===t.length){del=true;wait=1500}
+  else if(del&&n===0){del=false;w=(w+1)%words.length;wait=300}
+  setTimeout(type,wait);
+}
+if(!calm){
+  el.textContent="";type();
+  document.querySelectorAll("[data-count]").forEach(b=>{
+    let i=0;b.textContent=0;
+    const t=setInterval(()=>{b.textContent=++i;if(i>=+b.dataset.count)clearInterval(t)},250);
+  });
+}
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(list=>list.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.remove("hide");io.unobserve(e.target)}
+  }),{threshold:.1});
+  document.querySelectorAll(".rv").forEach(x=>{x.classList.add("hide");io.observe(x)});
+}
+const filters=document.querySelectorAll("#filters button");
+filters.forEach(btn=>btn.onclick=()=>{
+  filters.forEach(b=>b.classList.toggle("on",b===btn));
+  document.querySelectorAll("[data-term]").forEach(c=>c.hidden=btn.dataset.f!=="all"&&c.dataset.term!==btn.dataset.f);
+});
+const viewer=document.getElementById("viewer"),big=viewer.querySelector("img");
+document.querySelectorAll("#awards a.card,#honours a.card").forEach(c=>c.onclick=e=>{
+  e.preventDefault();
+  big.src=c.getAttribute("href");big.alt=c.querySelector("img").alt;
+  viewer.showModal();
+});
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+</script>
 </body>
-
 </html>
