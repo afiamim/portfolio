@@ -37,7 +37,7 @@ section{padding-top:72px;padding-bottom:32px;border-top:1px solid var(--line)}
 .about{display:grid;gap:40px;grid-template-columns:320px 1fr;align-items:start}
 .about-photo{display:block;width:100%;height:auto;border-radius:12px}
 .skills-title{margin-top:36px}
-.skills{display:grid;gap:14px 28px;grid-template-columns:repeat(2,1fr)}
+.skills{margin-bottom:40px;display:grid;gap:14px 28px;grid-template-columns:repeat(2,1fr)}
 .skill p{display:flex;justify-content:space-between}
 .bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--accent)}
@@ -116,14 +116,14 @@ header>img{animation:float 4s ease-in-out infinite}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Afia Anam Mim</b><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#honours">Awards</a><a href="#awards">Certificates</a><a href="#interests">Hobbies</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b>Afia Anam Mim</b><button type="button" id="menu-btn" aria-expanded="false" aria-label="Menu">☰</button><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#honours">Awards</a><a href="#awards">Certificates</a><a href="#interests">Hobbies</a><a href="#contact">Contact</a></div></nav>
 
 <header class="wrap" id="home">
 <div>
 <h1>Assalamualaikum, I’m Afia Anam.</h1>
-<h3 id="typed">Student at UAP</h3>
+<h3 id="typed">CSE Student at UAP · Aspiring AI/ML Researcher</h3>
 <p>I enjoy solving problems, and my academic interests are in Artificial Intelligence and Machine Learning.</p>
-<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/afiamim">GitHub</a><a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/afiaanammim/">LinkedIn</a></div>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/afiamim">GitHub</a><a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/afiaanammim/">LinkedIn</a><a class="btn" href="pdf/Afia_Anam_Mim_CV.pdf" download>Download CV</a></div>
 <div class="stats">
 <div><b data-count="4">4</b><span>VC Awards</span></div>
 <div><b data-count="5">5</b><span>Academic projects</span></div>
@@ -139,7 +139,12 @@ header>img{animation:float 4s ease-in-out infinite}
 <img class="about-photo rv" src="img/img2.jpg" alt="Afia Anam Mim">
 <div>
 <h2>About me</h2>
-<p>I am Afia, a fourth-year Computer Science and Engineering student passionate about problem solving. Over the past three years, I have developed solid skills in Data Structures and Algorithms, Competitive Programming, and core mathematical concepts including Probability and Statistics &amp; learn Machine Learning. I am proficient in C programming language, Java, Python and SQL. My academic interests lie in Artificial Intelligence, Machine Learning.</p>
+<p>I’m Afia, a third-year Computer Science and Engineering student at UAP. My academic interests are Artificial Intelligence and Machine Learning. I have a foundation in data structures, algorithms, probability and statistics, and I work with C, Java, Python and SQL.</p>
+<p>Through course papers, I have explored gene mutation detection using Machine Learning, Federated Learning in healthcare and optical communication networks.</p>
+<p>I also enjoy building practical solutions, including web applications, database systems and an IoT smart parking prototype.</p>
+<p>My long-term goal is to pursue a PhD in Computer Science and build a career in research and academia.</p>
+</div>
+</div>
 <h2 class="skills-title">Skills</h2>
 <div class="skills rv">
 <div class="skill"><p><span>HTML</span><span>85%</span></p><div class="bar"><i style="width:85%"></i></div></div>
@@ -151,11 +156,9 @@ header>img{animation:float 4s ease-in-out infinite}
 <div class="skill"><p><span>Software Development (Spring Boot &amp; Django)</span><span>70%</span></p><div class="bar"><i style="width:70%"></i></div></div>
 <div class="skill"><p><span>Machine Learning &amp; Research</span><span>45%</span></p><div class="bar"><i style="width:45%"></i></div></div>
 </div>
-</div>
-</div>
 <div class="grid">
 <div class="card rv"><h3>Programming</h3><p>C, C++, Java, Python</p></div>
-<div class="card rv"><h3>Web and databases</h3><p>HTML, CSS, SQL, MySQL</p></div>
+<div class="card rv"><h3>Web and databases</h3><p>HTML, CSS, Django, Spring Boot, MySQL, Oracle SQL</p></div>
 <div class="card rv"><h3>Foundations</h3><p>Data structures, algorithms, probability and statistics</p></div>
 </div>
 </section>
@@ -172,11 +175,11 @@ header>img{animation:float 4s ease-in-out infinite}
 <section id="projects">
 <h2>Projects</h2>
 <div class="grid">
-<a class="card rv" href="https://github.com/afiamim/Hospital-management-system" target="_blank" rel="noopener"><h3>Hospital Management System</h3><p><small>Mar 2025 - Apr 2025</small></p><p><b>Tools: Java, OOP</b></p><p>A Java application built with object-oriented programming to organise hospital records and day-to-day management tasks.</p><span class="more">View on GitHub</span></a>
-<a class="card rv" href="https://github.com/afiamim/BloodProject" target="_blank" rel="noopener"><h3>Blood Bank Management System</h3><p><small>Sep 2025 - Nov 2025</small></p><p><b>Tools: Oracle SQL</b></p><p>A database project to manage blood bank information in a structured way.</p><span class="more">View on GitHub</span></a>
-<a class="card rv" href="https://github.com/afiamim/ShilpoShop" target="_blank" rel="noopener"><h3>ShilpoShop - A Local Artisan Website</h3><p><small>Mar 2026 - Apr 2026</small></p><p><b>Tools: Python, CSS, Django, HTML</b></p><p>A website that showcases the work of local artisans and helps visitors discover their handmade products.</p><span class="more">View on GitHub</span></a>
-<a class="card rv" href="https://github.com/masudrana-prog/EcoSphere" target="_blank" rel="noopener"><h3>EcoSphere - A Smart Tree Plantation, Monitoring &amp; Sustainability Platform</h3><p><small>Aug 2026 - Nov 2026</small></p><p><b>Tools: Spring Boot, Java</b></p><p>A platform that supports tree plantation, keeps track of planted trees and encourages a more sustainable environment.</p><span class="more">View on GitHub</span></a>
+<a class="card rv" href="https://github.com/masudrana-prog/EcoSphere" target="_blank" rel="noopener"><h3>EcoSphere - A Smart Tree Plantation, Monitoring &amp; Sustainability Platform</h3><p><small>Aug 2026 - Nov 2026</small></p><p><b>Tools: Java, Spring Boot, Thymeleaf</b></p><p>A platform for tree plantation and community environmental action, with a carbon footprint calculator, nursery marketplace, NGO verification, growth tracking, rewards and a community news feed.</p><span class="more">View on GitHub</span></a>
 <article class="card rv"><h3>SmartPark - IoT Smart Parking System</h3><p><small>Course project · Supervisor: Tasnim Jahin Mowla, Lecturer</small></p><p><b>Tools: ESP32, Arduino C++, HTML, CSS, JavaScript</b></p><p>A four-slot prototype that controls an entry and exit barrier, counts free spaces and shows live status on an LCD and a Wi-Fi web dashboard.</p><p><small>Team: MD. Masud Rana, Afia Anam Mim, Nazmoon Nahar</small></p></article>
+<a class="card rv" href="https://github.com/afiamim/ShilpoShop" target="_blank" rel="noopener"><h3>ShilpoShop - A Local Artisan Website</h3><p><small>Mar 2026 - Apr 2026</small></p><p><b>Tools: Python, CSS, Django, HTML</b></p><p>A website that showcases the work of local artisans and helps visitors discover their handmade products.</p><span class="more">View on GitHub</span></a>
+<a class="card rv" href="https://github.com/afiamim/BloodProject" target="_blank" rel="noopener"><h3>Blood Bank Management System</h3><p><small>Sep 2025 - Nov 2025</small></p><p><b>Tools: Oracle SQL</b></p><p>A database project to manage blood bank information in a structured way.</p><span class="more">View on GitHub</span></a>
+<a class="card rv" href="https://github.com/afiamim/Hospital-management-system" target="_blank" rel="noopener"><h3>Hospital Management System</h3><p><small>Mar 2025 - Apr 2025</small></p><p><b>Tools: Java, OOP</b></p><p>A Java application built with object-oriented programming to organise hospital records and day-to-day management tasks.</p><span class="more">View on GitHub</span></a>
 </div>
 </section>
 
@@ -246,6 +249,15 @@ header>img{animation:float 4s ease-in-out infinite}
 #contact .friends{border-top:1px solid var(--line);padding-top:24px;text-align:center}
 #contact .friends a{margin:0 10px}
 #contact .copy{margin-top:12px;text-align:center;color:var(--mute)}
+#menu-btn{display:none}
+@media(max-width:860px){
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;overflow:visible;white-space:normal;row-gap:0}
+#menu-btn{display:block;margin-left:auto;background:none;border:1px solid var(--line);border-radius:6px;color:var(--ink);font-size:20px;padding:4px 12px;cursor:pointer}
+nav .wrap a{display:none;width:100%;margin:0;padding:8px 0}
+nav.open .wrap a{display:block}
+}
+.about{align-items:center}
+.about p{margin-bottom:14px}
 </style>
 <div class="wrap">
 <div class="head">
@@ -277,7 +289,7 @@ header>img{animation:float 4s ease-in-out infinite}
 </footer>
 <script>
 const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const words=["Student at UAP","Learner","Research Enthusiast in AI & ML"];
+const words=["CSE Student at UAP","Aspiring AI/ML Researcher"];
 const el=document.getElementById("typed");
 let w=0,n=0,del=false;
 function type(){
@@ -314,6 +326,12 @@ document.querySelectorAll("#awards a.card,#honours a.card").forEach(c=>c.onclick
   viewer.showModal();
 });
 viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
+</script>
+<script>
+const nv=document.querySelector("nav"),mb=document.getElementById("menu-btn");
+const setMenu=o=>{nv.classList.toggle("open",o);mb.setAttribute("aria-expanded",o)};
+mb.onclick=()=>setMenu(!nv.classList.contains("open"));
+nv.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
 </script>
 </body>
 </html>
