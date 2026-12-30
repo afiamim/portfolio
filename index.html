@@ -113,6 +113,14 @@ header>img{animation:float 4s ease-in-out infinite}
 .card:is(:hover,:focus,:active) div :is(h3,p){translate:6px 0}
 }
 @media(max-width:760px){.grid.hobbies,.grid.honours{grid-template-columns:1fr}}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+@media(max-width:700px){.projects{grid-template-columns:1fr}}
+.project{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;overflow:hidden}
+.project>img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#0c1020}
+.project .body{padding:22px 24px}
+.project ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:14px}
+.project li{border:1px solid var(--line);border-radius:20px;padding:3px 13px;font-size:.85rem;color:var(--accent)}
+.project .gh{display:inline-block;margin-top:14px;padding:10px 18px;border-radius:6px;background:var(--accent);color:var(--bg);text-decoration:none}
 </style>
 </head>
 <body>
@@ -173,13 +181,14 @@ header>img{animation:float 4s ease-in-out infinite}
 </section>
 
 <section id="projects">
-<h2>Projects</h2>
-<div class="grid">
-<a class="card rv" href="https://github.com/masudrana-prog/EcoSphere" target="_blank" rel="noopener"><h3>EcoSphere - A Smart Tree Plantation, Monitoring &amp; Sustainability Platform</h3><p><small>Aug 2026 - Nov 2026</small></p><p><b>Tools: Java, Spring Boot, Thymeleaf</b></p><p>A platform for tree plantation and community environmental action, with a carbon footprint calculator, nursery marketplace, NGO verification, growth tracking, rewards and a community news feed.</p><span class="more">View on GitHub</span></a>
-<article class="card rv"><h3>SmartPark - IoT Smart Parking System</h3><p><small>Course project · Supervisor: Tasnim Jahin Mowla, Lecturer</small></p><p><b>Tools: ESP32, Arduino C++, HTML, CSS, JavaScript</b></p><p>A four-slot prototype that controls an entry and exit barrier, counts free spaces and shows live status on an LCD and a Wi-Fi web dashboard.</p><p><small>Team: MD. Masud Rana, Afia Anam Mim, Nazmoon Nahar</small></p></article>
-<a class="card rv" href="https://github.com/afiamim/ShilpoShop" target="_blank" rel="noopener"><h3>ShilpoShop - A Local Artisan Website</h3><p><small>Mar 2026 - Apr 2026</small></p><p><b>Tools: Python, CSS, Django, HTML</b></p><p>A website that showcases the work of local artisans and helps visitors discover their handmade products.</p><span class="more">View on GitHub</span></a>
-<a class="card rv" href="https://github.com/afiamim/BloodProject" target="_blank" rel="noopener"><h3>Blood Bank Management System</h3><p><small>Sep 2025 - Nov 2025</small></p><p><b>Tools: Oracle SQL</b></p><p>A database project to manage blood bank information in a structured way.</p><span class="more">View on GitHub</span></a>
-<a class="card rv" href="https://github.com/afiamim/Hospital-management-system" target="_blank" rel="noopener"><h3>Hospital Management System</h3><p><small>Mar 2025 - Apr 2025</small></p><p><b>Tools: Java, OOP</b></p><p>A Java application built with object-oriented programming to organise hospital records and day-to-day management tasks.</p><span class="more">View on GitHub</span></a>
+<h2>Featured Projects</h2>
+<p>Some of the projects I’ve developed during my academic journey.</p>
+<div class="projects">
+<article class="project rv"><img src="img/ecosphere.png" alt="EcoSphere home page"><div class="body"><h3>EcoSphere - A Smart Tree Plantation, Monitoring &amp; Sustainability Platform</h3><p><small>Aug 2026 - Nov 2026</small></p><p>A platform for tree plantation and community environmental action, with a carbon footprint calculator, nursery marketplace, NGO verification, growth tracking, rewards and a community news feed.</p><ul><li>Java</li><li>Spring Boot</li><li>Thymeleaf</li></ul><a class="gh" href="https://github.com/masudrana-prog/EcoSphere" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="project rv"><img src="img/smartpark.png" alt="SmartPark dashboard"><div class="body"><h3>SmartPark - IoT Smart Parking System</h3><p><small>Course project · Supervisor: Tasnim Jahin Mowla, Lecturer</small></p><p>A four-slot prototype that controls an entry and exit barrier, counts free spaces and shows live status on an LCD and a Wi-Fi web dashboard.</p><p><small>Team: MD. Masud Rana, Afia Anam Mim, Nazmoon Nahar</small></p><ul><li>ESP32</li><li>Arduino C++</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div></article>
+<article class="project rv"><img src="img/shilposhop.png" alt="ShilpoShop home page"><div class="body"><h3>ShilpoShop - A Local Artisan Website</h3><p><small>Mar 2026 - Apr 2026</small></p><p>A website that showcases the work of local artisans and helps visitors discover their handmade products.</p><ul><li>Python</li><li>CSS</li><li>Django</li><li>HTML</li></ul><a class="gh" href="https://github.com/afiamim/ShilpoShop" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="project rv"><img src="img/bloodbank.png" alt="Blood Bank web page"><div class="body"><h3>Blood Bank Management System</h3><p><small>Sep 2025 - Nov 2025</small></p><p>A database project to manage blood bank information in a structured way.</p><ul><li>Oracle SQL</li></ul><a class="gh" href="https://github.com/afiamim/BloodProject" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="project rv"><div class="body"><h3>Hospital Management System</h3><p><small>Mar 2025 - Apr 2025</small></p><p>A Java application built with object-oriented programming to organise hospital records and day-to-day management tasks.</p><ul><li>Java</li><li>OOP</li></ul><a class="gh" href="https://github.com/afiamim/Hospital-management-system" target="_blank" rel="noopener">GitHub ↗</a></div></article>
 </div>
 </section>
 
